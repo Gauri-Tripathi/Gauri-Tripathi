@@ -16,18 +16,6 @@ Currently working on speech-LLMs, multimodal models, and scalable training setup
 
 ---
 
-## 💡 What I Bring to the Table
-
-## What I Work On
-
-- Machine learning and deep learning 
-- Generative AI
-- Building and training speech models (TTS and speech-LLMs)
-- Python and Java
-- Technical writing on model architectures and training pipelines
-
-
----
 
 ## 🛠️ Tech Stack & Tools
 
@@ -40,18 +28,7 @@ Currently working on speech-LLMs, multimodal models, and scalable training setup
 ## 🌐 Portfolio  
 🎯 [Explore My Projects & Publications](https://gauritripathi.vercel.app/)
 
----
 
-## 📝 Recent Highlights
-
-- 📄 Paper accepted on **Synthetic Data for Rare Diseases**, using GANs and hybrid modeling approaches  
-- 🗣️ Currently building and training **TTS systems and speech-LLMs**, focusing on architecture and training strategies  
-- ⚙️ Fine-tuned **LLaMA 3.1 with AdaLoRA**, deployed via Hugging Face.
-- 🛠️ Built end-to-end AI systems using **Flask, Supabase, and Docker**  
-- ✍️ Writing technical blogs on **LLMs, and applied ML systems**
-
-
----
 
 ## 🌍 Connect with Me
 
@@ -63,4 +40,4 @@ Currently working on speech-LLMs, multimodal models, and scalable training setup
 
 ---
 
-⭐️ *"Making machines think, and humans understand them better."*  
+
