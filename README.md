@@ -3,16 +3,31 @@
 </h1>
 
 <p align="center">
-  <b> Working on speech models, generative AI, and applied machine learning systems.
+  AI Engineer & Researcher · Speech AI · Deep Learning · Machine Learning
+</p>
+
+<p align="center">
+  <a href="https://gauritripathi.vercel.app/">Portfolio</a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-Hi, **I'm Gauri Tripathi** — an ML engineer building speech models and generative AI systems.
-I've trained deep learning models, run large scale experiments, and built end-to-end ML pipelines.
-Currently working on speech-LLMs, multimodal models, and scalable training setups.
+Hi, **I'm Gauri Tripathi** — I build and study deep learning systems, with a focus on speech, generative modelling, and multimodal intelligence. My interests span model architectures, representation learning, large-scale training, and inference optimization.
+
+### Technical Interests
+ -- Language models and multimodal learning
+
+-- Generative modelling, diffusion and flow matching
+
+-- Representation learning and latent spaces
+
+-- Efficient model inference and optimization
+
+-- Distributed training and ML systems
+
+Currently focused on speech AI, particularly speech language models, neural audio representations, and speech-to-speech generation.
 
 ---
 
